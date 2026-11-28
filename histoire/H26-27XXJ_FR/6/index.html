@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>monde.c | Spica</title>
+
+    <!-- 调用列表 -->
+    <script src="/js/common-head.js" fetchpriority="high"></script>
+    <script src="/js/common-his.js"></script>
+
+    <!-- 代码块与代码高亮样式 -->
+    <link rel="stylesheet" href="/css/code.css">
+</head>
+
+<body>
+    <!-- 顶栏，需带着 -->
+    <div id="header-placeholder"></div>
+
+    <!-- 主体内容 -->
+    <main class="main-content" role="main">
+        <p data-progress-start></p>
+
+        <!-- 大标题 -->
+        <h1 class="shaking-text" style="position: relative;">
+            monde.c
+        </h1>
+        <p class="date-line">发布：28/11/2026</p>
+
+        <!-- SPICA:BEGIN:MARKDOWN_BODY -->
+        <p>Au commencement, Dieu créa le langage C.</p>
+        <p>Le fichier était informe et vide, les ténèbres couvraient la surface de la pile ; l’Esprit de Dieu s’exécutait au-dessus de la mémoire.</p>
+        <p>Dieu dit : « Que le compilateur soit ! » Et le compilateur fut.</p>
+        <p>Dieu vit que la sortie était bonne, et il la sépara des messages d’erreur. Dieu appela la sortie stdout et les messages d’erreur stderr. Il y eut une compilation, et il y eut une exécution : ce fut le premier jour.</p>
+        <p>Dieu dit : « Qu’il y ait une barrière entre les natures, pour séparer le bien du mal. »</p>
+
+        <pre class="code-block"><code><span class="pp">#include</span> <span class="header">&lt;stdbool.h&gt;</span>
+
+typedef <span class="kw">struct</span> {
+    <span class="type">bool</span> bien;
+    <span class="type">bool</span> mal;
+} <span class="type">Nature</span>;</code></pre>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> conversion may alter its value [<span class="warning-code">-Wconversion</span>]</code></pre>
+
+        <p>Dieu dit : « Ce qui compile est bon. » Et cela fut ainsi. Il y eut une compilation, et il y eut une exécution : ce fut le deuxième jour.</p>
+        <p>Dieu dit : « Que les eaux qui sont au-dessous du ciel se rassemblent en un seul lieu, et que la terre ferme paraisse. Que la terre produise de la verdure, des plantes portant semence et des arbres donnant du fruit, chacun selon son espèce. »</p>
+
+        <pre class="code-block"><code>eaux.<span class="fn">rassembler</span>();
+terre.<span class="fn">apparaitre</span>();
+terre.vegetation.<span class="fn">produire_par_espece</span>();</code></pre>
+
+        <p>Dieu vit que cela était bon. Il y eut une compilation, et il y eut une exécution : ce fut le troisième jour.</p>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> implicit declaration of function ‘temp’ [<span class="warning-code">-Wimplicit-function-declaration</span>]</code></pre>
+
+        <p>Alors Dieu dit : « Qu’il y ait des luminaires dans le ciel, pour séparer le jour de la nuit ; qu’ils servent de signes pour marquer les saisons, les jours et les années. »</p>
+
+        <pre class="code-block"><code>ciel.astres.<span class="fn">regler</span>(saisons, jours, annees);</code></pre>
+
+        <p>Dieu vit que cela était bon. Il y eut une compilation, et il y eut une exécution : ce fut le quatrième jour.</p>
+        <p>Dieu dit : « Que les eaux foisonnent d’êtres vivants et que les oiseaux volent au-dessus de la terre. » Et il les bénit en disant : « Soyez féconds et multipliez-vous. »</p>
+
+        <pre class="code-block"><code><span class="pp">#include</span> <span class="header">&lt;stdlib.h&gt;</span>
+
+<span class="type">void</span> <span class="fn">creer_les_animaux</span>(<span class="type">void</span>) {
+    <span class="type">int</span> *animaux = <span class="fn">malloc</span>(<span class="kw">sizeof</span> *animaux);
+    *animaux = <span class="number">1</span>;
+}</code></pre>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> dereference of possibly-NULL ‘animaux’ [CWE-690] [<span class="warning-code">-Wanalyzer-possible-null-dereference</span>]
+<span class="warning-label">warning:</span> leak of ‘animaux’ [CWE-401] [<span class="warning-code">-Wanalyzer-malloc-leak</span>]</code></pre>
+
+        <p>Le compilateur se bornait à émettre ses avertissements, comme à l’ordinaire.</p>
+        <p>Dieu dit : « La vie ne reçoit pas toujours de demeure ; quand elle en a reçu une, on ne la lui reprend pas. » Dieu vit que cela était bon.</p>
+        <p>Il y eut une compilation, et il y eut une exécution : ce fut le cinquième jour.</p>
+        <p>Dieu dit : « Faisons l’homme à notre image, selon notre ressemblance, pour qu’il domine sur les poissons de la mer, sur les oiseaux du ciel, sur le bétail de la terre et sur la terre entière. » Dieu créa donc l’homme et la femme à sa propre image.</p>
+        <p>Dieu forma l’homme de la poussière de la terre et souffla dans ses narines un souffle de vie ; il lui donna la raison, la liberté et l’amour, et mit en lui le cœur défini au deuxième jour, afin qu’il cultive et garde la terre où il demeurait.</p>
+        <p>Dieu dit : « Je vous donne pour nourriture les plantes qui portent semence et les arbres dont le fruit porte sa semence ; quant aux bêtes de la terre et aux oiseaux du ciel, je leur donne l’herbe verte. »</p>
+
+        <pre class="code-block"><code><span class="kw">struct</span> humain {
+    <span class="type">int</span> poussiere;
+    <span class="type">int</span> souffle;
+    <span class="type">int</span> raison;
+    <span class="type">int</span> liberte;
+    <span class="type">int</span> amour;
+    <span class="type">Nature</span> nature;
+    <span class="type">double</span> consommation;
+};
+
+<span class="pp">#define</span> <span class="macro">RESSOURCES</span> <span class="number">3</span>
+<span class="pp">#define</span> <span class="macro">ABONDANCE</span> <span class="number">10</span>
+
+<span class="type">int</span> <span class="fn">main</span>(<span class="type">void</span>) {
+    <span class="kw">struct</span> humain adam = {<span class="number">1</span>, <span class="number">1</span>, <span class="number">1</span>, <span class="number">1</span>, <span class="number">1</span>, nature, <span class="number">1.0</span>};
+    <span class="type">int</span> ressources[<span class="macro">RESSOURCES</span>] = {
+        <span class="macro">ABONDANCE</span>, <span class="macro">ABONDANCE</span>, <span class="macro">ABONDANCE</span>
+    };
+    <span class="type">int</span> biodiversite = <span class="number">1</span>;
+    <span class="type">int</span> generation_future;
+
+    <span class="kw">while</span> (!jugement_dernier) {
+        adam.consommation *= <span class="number">1.25</span>;
+    }
+
+    <span class="kw">for</span> (<span class="type">int</span> i = <span class="number">0</span>; i &lt; <span class="macro">RESSOURCES</span>; i++) {
+        ressources[i] -= adam.consommation;
+    }
+
+    ressources[<span class="number">3</span>] += <span class="macro">ABONDANCE</span>;
+    <span class="kw">return</span> generation_future;
+}</code></pre>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> unused variable ‘biodiversite’ [<span class="warning-code">-Wunused-variable</span>]
+<span class="warning-label">warning:</span> ‘generation_future’ is used uninitialized [<span class="warning-code">-Wuninitialized</span>]
+<span class="warning-label">warning:</span> array subscript 3 is above array bounds of ‘int[3]’ [<span class="warning-code">-Warray-bounds=</span>]</code></pre>
+
+        <p>La raison, la liberté et l’amour semblaient n’avoir jamais été lus, mais ce qui compile est bon. Dieu vit que tout ce qu’il avait fait était très bon. Il y eut une compilation, et il y eut une exécution : ce fut le sixième jour.</p>
+
+        <pre class="code-block"><code>monde_test.c:12:test_jour_1_lumiere_et_tenebres:<span class="test-pass">PASS</span>
+monde_test.c:18:test_jour_2_bien_et_mal:<span class="test-pass">PASS</span>
+monde_test.c:25:test_jour_3_terre_et_vegetation:<span class="test-pass">PASS</span>
+monde_test.c:31:test_jour_4_astres_et_saisons:<span class="test-pass">PASS</span>
+monde_test.c:39:test_jour_5_creer_les_animaux:<span class="test-pass">PASS</span>
+monde_test.c:54:test_jour_6_creer_humain:<span class="test-pass">PASS</span>
+-----------------------
+6 Tests 0 Failures 0 Ignored
+<span class="test-summary">OK</span></code></pre>
+
+<hr class="section-divider">
+<p>Pour consulter la version originale en chinois, veuillez cliquer <a href="/histoire/H26-27XXJ/6/">ici</a>.</p>
+        <!-- SPICA:END:MARKDOWN_BODY -->
+
+        <p data-progress-end></p>
+        <hr class="section-divider">
+        <div id="chapter-nav-root"></div>   <!-- 翻章按钮 -->
+        <div id="giscus-container"></div>   <!-- 评论系统 -->
+        <script src="/js/giscus.js"></script>
+    </main>
+
+    <!-- 左下角日期 -->
+    <div class="page-dates">
+        发布：28/11/2026　修改：28/11/2026　字数：<span id="count"></span>
+    </div>
+
+    <!-- 底栏，需带着 -->
+    <div id="footer-placeholder"></div>
+</body>
+</html>

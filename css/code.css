@@ -1,0 +1,176 @@
+/* 代码块基础样式 */
+.code-block {
+    box-sizing: border-box;
+    margin-block: 0.9em 1.1em;
+    margin-inline: var(--reading-gutter-left) var(--reading-gutter-right);
+    padding: 1em 1.2em;
+    overflow-x: auto;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    background: #f6f8fa;
+    color: #24292f;
+    font-family: Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.92em;
+    line-height: 1.65;
+    tab-size: 4;
+    white-space: pre;
+}
+
+.code-block code {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+}
+
+/* 行内代码 */
+.main-content p code {
+    padding: 0.12em 0.35em;
+    border-radius: 4px;
+    background: #f6f8fa;
+    color: #8250df;
+    font-family: Consolas, "Liberation Mono", Menlo, monospace;
+    font-size: 0.92em;
+}
+
+/* C / 通用语法高亮 */
+.code-block .pp,
+.code-block .kw {
+    color: #cf222e;
+    font-weight: 600;
+}
+
+.code-block .header,
+.code-block .string {
+    color: #0a3069;
+}
+
+.code-block .type,
+.code-block .number {
+    color: #0550ae;
+}
+
+.code-block .fn {
+    color: #8250df;
+}
+
+.code-block .macro,
+.code-block .member {
+    color: #953800;
+}
+
+/* 补充的通用高亮类别，供后续代码片段复用 */
+.code-block .comment {
+    color: #6e7781;
+    font-style: italic;
+}
+
+.code-block .operator,
+.code-block .punctuation {
+    color: #24292f;
+}
+
+.code-block .constant,
+.code-block .boolean,
+.code-block .builtin {
+    color: #0550ae;
+}
+
+.code-block .variable,
+.code-block .parameter {
+    color: #953800;
+}
+
+.code-block .attribute,
+.code-block .tag,
+.code-block .symbol {
+    color: #116329;
+}
+
+/* 编译器警告与测试结果 */
+.code-block .warning-label {
+    color: #cf222e;
+    font-weight: 700;
+}
+
+.code-block .warning-code {
+    color: #8250df;
+}
+
+.code-block .test-pass {
+    color: #1a7f37;
+    font-weight: 700;
+}
+
+.code-block .test-summary {
+    color: #0550ae;
+    font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+    .code-block {
+        border-color: #3d444d;
+        background: #161b22;
+        color: #e6edf3;
+    }
+
+    .main-content p code {
+        background: #161b22;
+        color: #d2a8ff;
+    }
+
+    .code-block .pp,
+    .code-block .kw,
+    .code-block .warning-label {
+        color: #ff7b72;
+    }
+
+    .code-block .header,
+    .code-block .string {
+        color: #a5d6ff;
+    }
+
+    .code-block .type,
+    .code-block .number,
+    .code-block .test-summary,
+    .code-block .constant,
+    .code-block .boolean,
+    .code-block .builtin {
+        color: #79c0ff;
+    }
+
+    .code-block .fn {
+        color: #d2a8ff;
+    }
+
+    .code-block .macro,
+    .code-block .member,
+    .code-block .variable,
+    .code-block .parameter {
+        color: #ffa657;
+    }
+
+    .code-block .comment {
+        color: #8b949e;
+    }
+
+    .code-block .operator,
+    .code-block .punctuation {
+        color: #e6edf3;
+    }
+
+    .code-block .attribute,
+    .code-block .tag,
+    .code-block .symbol {
+        color: #7ee787;
+    }
+
+    .code-block .warning-code {
+        color: #d2a8ff;
+    }
+
+    .code-block .test-pass {
+        color: #3fb950;
+    }
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>monde.c | Spica</title>
+
+    <!-- 调用列表 -->
+    <script src="/js/common-head.js" fetchpriority="high"></script>
+    <script src="/js/common-his.js"></script>
+
+    <!-- 代码块与代码高亮样式 -->
+    <link rel="stylesheet" href="/css/code.css">
+</head>
+
+<body>
+    <!-- 顶栏，需带着 -->
+    <div id="header-placeholder"></div>
+
+    <!-- 主体内容 -->
+    <main class="main-content" role="main">
+        <p data-progress-start></p>
+
+        <!-- 大标题 -->
+        <h1 class="shaking-text" style="position: relative;">
+            monde.c
+        </h1>
+        <p class="date-line">发布：28/11/2026</p>
+
+        <!-- SPICA:BEGIN:MARKDOWN_BODY -->
+        <p>　　起初，神创造C语言。</p>
+        <p>　　文件是空虚混沌，栈面黑暗；神的灵运行在内存之上。</p>
+        <p>　　神说：“要有编译器。”就有了编译器。</p>
+        <p>　　神看输出是好的，就把输出和报错分开了。神称输出为 <code>stdout</code>，称报错为 <code>stderr</code>。有编译，有运行，这是头一日。</p>
+        <p>　　神说：“本性之间要有屏障，将好与坏分开。”</p>
+
+        <pre class="code-block"><code><span class="pp">#include</span> <span class="header">&lt;stdbool.h&gt;</span>
+
+typedef <span class="kw">struct</span> {
+    <span class="type">bool</span> bien;
+    <span class="type">bool</span> mal;
+} <span class="type">Nature</span>;</code></pre>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> conversion may alter its value [<span class="warning-code">-Wconversion</span>]</code></pre>
+
+        <p>　　神说：“能编译便是好的。”事就这样成了。有编译，有运行，是第二日。</p>
+        <p>　　神说：“天下的水要聚在一处，使旱地露出来。地要发生青草和结种子的菜蔬，并结果子的树木，各从其类。”</p>
+
+        <pre class="code-block"><code>eaux.<span class="fn">rassembler</span>();
+terre.<span class="fn">apparaitre</span>();
+terre.vegetation.<span class="fn">produire_par_espece</span>();</code></pre>
+
+        <p>　　神看着是好的。有编译，有运行，是第三日。</p>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> implicit declaration of function ‘temp’ [<span class="warning-code">-Wimplicit-function-declaration</span>]</code></pre>
+
+        <p>　　于是神说：“天上要有光体，可以分昼夜，作记号，定节令、日子、年岁。”</p>
+
+        <pre class="code-block"><code>ciel.astres.<span class="fn">regler</span>(saisons, jours, annees);</code></pre>
+
+        <p>　　神看着是好的。有编译，有运行，是第四日。</p>
+        <p>　　神说：“水要多多滋生有生命的物，要有雀鸟飞在地面以上。”又赐福说：“滋生繁多。”</p>
+
+        <pre class="code-block"><code><span class="pp">#include</span> <span class="header">&lt;stdlib.h&gt;</span>
+
+<span class="type">void</span> <span class="fn">creer_les_animaux</span>(<span class="type">void</span>) {
+    <span class="type">int</span> *animaux = <span class="fn">malloc</span>(<span class="kw">sizeof</span> *animaux);
+    *animaux = <span class="number">1</span>;
+}</code></pre>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> dereference of possibly-NULL ‘animaux’ [CWE-690] [<span class="warning-code">-Wanalyzer-possible-null-dereference</span>]
+<span class="warning-label">warning:</span> leak of ‘animaux’ [CWE-401] [<span class="warning-code">-Wanalyzer-malloc-leak</span>]</code></pre>
+
+        <p>　　编译器只是如常警告着。</p>
+        <p>　　神说：“生命未必得着居所；既得着了，便不再收回。”神看着是好的。</p>
+        <p>　　有编译，有运行，是第五日。</p>
+        <p>　　神说：“我们要照着我们的形象、按着我们的样式造人，使他们管理海里的鱼、空中的鸟、地上的牲畜，和全地。”神就照着自己的形象造男造女。</p>
+        <p>　　神用地上的尘土造人，将生气吹在他鼻孔里，赐他理性、自由与爱，将第二日定义的心放在他里面，使他修理、看守所住之地。</p>
+        <p>　　神说：“我将结种子的菜蔬和结有核果子的树赐给你们作食物；至于走兽和飞鸟，我将青草赐给它们。”</p>
+
+        <pre class="code-block"><code><span class="kw">struct</span> humain {
+    <span class="type">int</span> poussiere;
+    <span class="type">int</span> souffle;
+    <span class="type">int</span> raison;
+    <span class="type">int</span> liberte;
+    <span class="type">int</span> amour;
+    <span class="type">Nature</span> nature;
+    <span class="type">double</span> consommation;
+};
+
+<span class="pp">#define</span> <span class="macro">RESSOURCES</span> <span class="number">3</span>
+<span class="pp">#define</span> <span class="macro">ABONDANCE</span> <span class="number">10</span>
+
+<span class="type">int</span> <span class="fn">main</span>(<span class="type">void</span>) {
+    <span class="kw">struct</span> humain adam = {<span class="number">1</span>, <span class="number">1</span>, <span class="number">1</span>, <span class="number">1</span>, <span class="number">1</span>, nature, <span class="number">1.0</span>};
+    <span class="type">int</span> ressources[<span class="macro">RESSOURCES</span>] = {
+        <span class="macro">ABONDANCE</span>, <span class="macro">ABONDANCE</span>, <span class="macro">ABONDANCE</span>
+    };
+    <span class="type">int</span> biodiversite = <span class="number">1</span>;
+    <span class="type">int</span> generation_future;
+
+    <span class="kw">while</span> (!jugement_dernier) {
+        adam.consommation *= <span class="number">1.25</span>;
+    }
+
+    <span class="kw">for</span> (<span class="type">int</span> i = <span class="number">0</span>; i &lt; <span class="macro">RESSOURCES</span>; i++) {
+        ressources[i] -= adam.consommation;
+    }
+
+    ressources[<span class="number">3</span>] += <span class="macro">ABONDANCE</span>;
+    <span class="kw">return</span> generation_future;
+}</code></pre>
+
+        <pre class="code-block"><code><span class="warning-label">warning:</span> unused variable ‘biodiversite’ [<span class="warning-code">-Wunused-variable</span>]
+<span class="warning-label">warning:</span> ‘generation_future’ is used uninitialized [<span class="warning-code">-Wuninitialized</span>]
+<span class="warning-label">warning:</span> array subscript 3 is above array bounds of ‘int[3]’ [<span class="warning-code">-Warray-bounds=</span>]</code></pre>
+
+        <p>　　理性、自由与爱似乎从未被读取，但能编译便是好的。神看着一切所造的都甚好。有编译，有运行，是第六日。</p>
+
+        <pre class="code-block"><code>monde_test.c:12:test_jour_1_lumiere_et_tenebres:<span class="test-pass">PASS</span>
+monde_test.c:18:test_jour_2_bien_et_mal:<span class="test-pass">PASS</span>
+monde_test.c:25:test_jour_3_terre_et_vegetation:<span class="test-pass">PASS</span>
+monde_test.c:31:test_jour_4_astres_et_saisons:<span class="test-pass">PASS</span>
+monde_test.c:39:test_jour_5_creer_les_animaux:<span class="test-pass">PASS</span>
+monde_test.c:54:test_jour_6_creer_humain:<span class="test-pass">PASS</span>
+-----------------------
+6 Tests 0 Failures 0 Ignored
+<span class="test-summary">OK</span></code></pre>
+
+<hr class="section-divider">
+<p>点击<a href="/histoire/H26-27XXJ_FR/6/">这里</a>查看法语翻译版本。
+<br>
+Pour la version française, veuillez cliquer <a href="/histoire/H26-27XXJ_FR/6/">ici</a>.
+</p>
+        <!-- SPICA:END:MARKDOWN_BODY -->
+
+        <p data-progress-end></p>
+        <hr class="section-divider">
+        <div id="chapter-nav-root"></div>   <!-- 翻章按钮 -->
+        <div id="giscus-container"></div>   <!-- 评论系统 -->
+        <script src="/js/giscus.js"></script>
+    </main>
+
+    <!-- 左下角日期 -->
+    <div class="page-dates">
+        发布：28/11/2026　修改：28/11/2026　字数：<span id="count"></span>
+    </div>
+
+    <!-- 底栏，需带着 -->
+    <div id="footer-placeholder"></div>
+</body>
+</html>
