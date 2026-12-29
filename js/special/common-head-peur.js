@@ -154,7 +154,7 @@
   if (location.pathname !== "/" && location.pathname !== "/index.html") {
     fontPreloads.push({
       rel: "preload",
-      href: "/fonts/LXGWWenKai-cjk-site-extra.woff2?v=4a34cadf5892",
+      href: "/fonts/LXGWWenKai-cjk-site-extra.woff2?v=34be31f97653",
       as: "font",
       type: "font/woff2",
       crossorigin: true,
